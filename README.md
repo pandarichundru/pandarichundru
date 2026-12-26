@@ -7,9 +7,9 @@
 I'm Pandari, an Associate Consultant at IT Xperts Hub in Hyderabad.<br>
 By day I trace HxGN EAM transactions through SQL Server. By night I build things like these.
 
-<img src="art/line.svg" alt="The line: SINK, Inkwisp, EAM Academy, Portfolio, Web logs, Brain MRI" width="100%">
+<img src="art/line.svg" alt="The line: SINK, Windward Isles, Inkwisp, EAM Academy, Portfolio, Web logs, Brain MRI" width="100%">
 
-<sub>Six stops. Every sign and picture below is a door. The orange moon is sAI. It follows me everywhere.</sub>
+<sub>Seven stops. Most signs and pictures below are doors. The orange moon is sAI. It follows me everywhere.</sub>
 
 </div>
 
@@ -24,7 +24,16 @@ By day I trace HxGN EAM transactions through SQL Server. By night I build things
 
 **Write a worry on the water and let it go.** It turns to sea glass and a reef grows around it. A 3D ocean that runs in your browser. [Step in](https://sink-ocean.vercel.app/)
 
-<a href="https://inkwisp.vercel.app"><img src="art/stop-2.svg" alt="Stop 2: Inkwisp. Mind the crumbs." width="100%"></a>
+<a href="https://pandarichundru.vercel.app/projects/windward-isles"><img src="art/stop-2.svg" alt="Stop 2: Windward Isles. Mind the edge of the world." width="100%"></a>
+
+<table><tr>
+<td width="50%"><a href="https://pandarichundru.vercel.app/projects/windward-isles"><img src="art/carpet.webp" alt="A flying carpet over a turquoise lagoon, facing a stone arch with a waterfall"></a></td>
+<td width="50%"><a href="https://pandarichundru.vercel.app/projects/windward-isles"><img src="art/village.webp" alt="A stilt village with thatched roofs and rope bridges over green water"></a></td>
+</tr></table>
+
+**The tide has stopped, and only a carpet can bring it home.** Ring the wind bells, ride a volcano's breath, keep a letter dry. Fly too far and the wind turns you round, politely. A private build for now, so [read the story](https://pandarichundru.vercel.app/projects/windward-isles) meanwhile.
+
+<a href="https://inkwisp.vercel.app"><img src="art/stop-3.svg" alt="Stop 3: Inkwisp. Mind the crumbs." width="100%"></a>
 
 <table><tr>
 <td width="50%"><a href="https://inkwisp.vercel.app"><img src="art/board.webp" alt="Sticky notes joined by arrows on a dotted board"></a></td>
@@ -33,7 +42,7 @@ By day I trace HxGN EAM transactions through SQL Server. By night I build things
 
 **A whiteboard that remembers paper.** The eraser wears down and leaves crumbs, and there is a broom to sweep them up. [Draw something](https://inkwisp.vercel.app) or [just rub things out](https://inkwisp.vercel.app/eraser.html)
 
-<a href="https://eam-academy.vercel.app/"><img src="art/stop-3.svg" alt="Stop 3: EAM Academy. Mind the pump." width="100%"></a>
+<a href="https://eam-academy.vercel.app/"><img src="art/stop-4.svg" alt="Stop 4: EAM Academy. Mind the pump." width="100%"></a>
 
 <table><tr>
 <td width="50%"><img src="art/academy.webp" alt="EAM Academy home, with a blue pump standing in open water"></td>
@@ -42,7 +51,7 @@ By day I trace HxGN EAM transactions through SQL Server. By night I build things
 
 **Learn asset management by fixing one pump.** 187 lessons and 110 SQL problems about machines, work orders and the people who forgot to close them. Members only, behind a PIN.
 
-<a href="https://pandarichundru.vercel.app"><img src="art/stop-4.svg" alt="Stop 4: Portfolio. Mind the robot." width="100%"></a>
+<a href="https://pandarichundru.vercel.app"><img src="art/stop-5.svg" alt="Stop 5: Portfolio. Mind the robot." width="100%"></a>
 
 <table><tr>
 <td width="50%"><a href="https://pandarichundru.vercel.app"><img src="art/portfolio.webp" alt="Portfolio home with the Hyderabad skyline and sAI"></a></td>
@@ -51,11 +60,11 @@ By day I trace HxGN EAM transactions through SQL Server. By night I build things
 
 **A skyline that keeps Hyderabad time,** a keyboard made of projects, and sAI, who will [answer your questions about me](https://pandarichundru.vercel.app/chat).
 
-<a href="https://github.com/pandarichundru/spark-dataframe-rdd-analytics"><img src="art/stop-5.svg" alt="Stop 5: Web logs. Mind the 500s." width="100%"></a>
+<a href="https://github.com/pandarichundru/spark-dataframe-rdd-analytics"><img src="art/stop-6.svg" alt="Stop 6: Web logs. Mind the 500s." width="100%"></a>
 
 **765,138 web requests, questioned with Spark.** One very chatty server, one patient notebook. [Read the log](https://github.com/pandarichundru/spark-dataframe-rdd-analytics)
 
-<a href="https://github.com/pandarichundru/Brain-Tumor-"><img src="art/stop-6.svg" alt="Stop 6: Brain MRI. Mind the overfitting." width="100%"></a>
+<a href="https://github.com/pandarichundru/Brain-Tumor-"><img src="art/stop-7.svg" alt="Stop 7: Brain MRI. Mind the overfitting." width="100%"></a>
 
 **Three models looked at brain scans, and the simplest one won.** What I learned from the famous one losing. [See the verdict](https://github.com/pandarichundru/Brain-Tumor-)
 
