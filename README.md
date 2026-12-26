@@ -24,14 +24,14 @@ By day I trace HxGN EAM transactions through SQL Server. By night I build things
 
 **Write a worry on the water and let it go.** It turns to sea glass and a reef grows around it. A 3D ocean that runs in your browser. [Step in](https://sink-ocean.vercel.app/)
 
-<a href="https://pandarichundru.vercel.app/projects/windward-isles"><img src="art/stop-2.svg" alt="Stop 2: Windward Isles. Mind the edge of the world." width="100%"></a>
+<a href="https://windward-isles.vercel.app/"><img src="art/stop-2.svg" alt="Stop 2: Windward Isles. Mind the edge of the world." width="100%"></a>
 
 <table><tr>
-<td width="50%"><a href="https://pandarichundru.vercel.app/projects/windward-isles"><img src="art/carpet.webp" alt="A flying carpet over a turquoise lagoon, facing a stone arch with a waterfall"></a></td>
-<td width="50%"><a href="https://pandarichundru.vercel.app/projects/windward-isles"><img src="art/village.webp" alt="A stilt village with thatched roofs and rope bridges over green water"></a></td>
+<td width="50%"><a href="https://windward-isles.vercel.app/"><img src="art/carpet.webp" alt="A flying carpet over a turquoise lagoon, facing a stone arch with a waterfall"></a></td>
+<td width="50%"><a href="https://windward-isles.vercel.app/"><img src="art/village.webp" alt="A stilt village with thatched roofs and rope bridges over green water"></a></td>
 </tr></table>
 
-**The tide has stopped, and only a carpet can bring it home.** Ring the wind bells, ride a volcano's breath, keep a letter dry. Fly too far and the wind turns you round, politely. A private build for now, so [read the story](https://pandarichundru.vercel.app/projects/windward-isles) meanwhile.
+**The tide has stopped, and only a carpet can bring it home.** Ring the wind bells, ride a volcano's breath, keep a letter dry. Fly too far and the wind turns you round, politely. [Take off](https://windward-isles.vercel.app/)
 
 <a href="https://inkwisp.vercel.app"><img src="art/stop-3.svg" alt="Stop 3: Inkwisp. Mind the crumbs." width="100%"></a>
 
