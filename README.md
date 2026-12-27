@@ -40,16 +40,16 @@ By day I trace HxGN EAM transactions through SQL Server. By night I build things
 <td width="50%"><a href="https://inkwisp.vercel.app/eraser.html"><img src="art/eraser.webp" alt="Eraser Lab with a 3D eraser and brush"></a></td>
 </tr></table>
 
-**A whiteboard that remembers paper.** The eraser wears down and leaves crumbs, and there is a broom to sweep them up. [Draw something](https://inkwisp.vercel.app) or [just rub things out](https://inkwisp.vercel.app/eraser.html)
+**A whiteboard that remembers paper.** The eraser wears down and leaves crumbs, and there is a broom to sweep them up. New: it works offline, keeps a backup and a Trash, exports PDFs with searchable text and reads handwriting in four languages. [Draw something](https://inkwisp.vercel.app) or [just rub things out](https://inkwisp.vercel.app/eraser.html)
 
 <a href="https://eam-academy.vercel.app/"><img src="art/stop-4.svg" alt="Stop 4: EAM Academy. Mind the pump." width="100%"></a>
 
 <table><tr>
-<td width="50%"><img src="art/academy.webp" alt="EAM Academy home, with a blue pump standing in open water"></td>
+<td width="50%"><img src="art/academy.webp" alt="EAM Academy sign-in page, with a centrifugal pump beside the team sign-in form"></td>
 <td width="50%"><img src="art/pump.webp" alt="A case study that follows one pump from record to repair"></td>
 </tr></table>
 
-**Learn asset management by fixing one pump.** 187 lessons and 110 SQL problems about machines, work orders and the people who forgot to close them. Members only, behind a PIN.
+**Learn asset management by fixing one pump.** 187 lessons and 110 SQL problems about machines, work orders and the people who forgot to close them. Every lesson is now in plain words, and every query explains itself line by line, running in your browser on SQLite compiled to WebAssembly. Members only, behind a PIN.
 
 <a href="https://pandarichundru.vercel.app"><img src="art/stop-5.svg" alt="Stop 5: Portfolio. Mind the robot." width="100%"></a>
 
