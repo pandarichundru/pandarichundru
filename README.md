@@ -7,9 +7,9 @@
 I'm Pandari, an Associate Consultant at IT Xperts Hub in Hyderabad.<br>
 By day I trace HxGN EAM transactions through SQL Server. By night I build things like these.
 
-<img src="art/line.svg" alt="The line: SINK, Windward Isles, Inkwisp, EAM Academy, Portfolio, Web logs, Brain MRI" width="100%">
+<img src="art/line.svg" alt="The line: SINK, Windward Isles, Inkwisp, EAM Academy, Portfolio, Web logs, Brain MRI, 262" width="100%">
 
-<sub>Seven stops. Most signs and pictures below are doors. The orange moon is sAI. It follows me everywhere.</sub>
+<sub>Eight stops. Most signs and pictures below are doors. The orange moon is sAI. It follows me everywhere.</sub>
 
 </div>
 
@@ -67,6 +67,15 @@ By day I trace HxGN EAM transactions through SQL Server. By night I build things
 <a href="https://github.com/pandarichundru/Brain-Tumor-"><img src="art/stop-7.svg" alt="Stop 7: Brain MRI. Mind the overfitting." width="100%"></a>
 
 **Three models looked at brain scans, and the simplest one won.** What I learned from the famous one losing. [See the verdict](https://github.com/pandarichundru/Brain-Tumor-)
+
+<a href="https://lunar-262.vercel.app"><img src="art/stop-8.svg" alt="Stop 8: 262. Mind the second hand." width="100%"></a>
+
+<table><tr>
+<td width="50%"><a href="https://lunar-262.vercel.app"><img src="art/moon.webp" alt="A steel moon watch rising from behind a pale lunar ridge"></a></td>
+<td width="50%"><a href="https://lunar-262.vercel.app/#anatomy"><img src="art/apart.webp" alt="The watch opened into thirteen labelled layers"></a></td>
+</tr></table>
+
+**A crystal shakes 262,144 times so one hand can move once.** Scroll and the watch comes apart, layer by layer. Tap a gear and it steps forward to be looked at. Then somebody turns off the Sun. An independent study, not affiliated with Bulova. [Wind it up](https://lunar-262.vercel.app)
 
 <br>
 
