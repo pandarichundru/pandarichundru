@@ -46,7 +46,7 @@ By day I trace HxGN EAM transactions through SQL Server. By night I build things
 
 <table><tr>
 <td width="50%"><img src="art/academy.webp" alt="EAM Academy sign-in page, with a centrifugal pump beside the team sign-in form"></td>
-<td width="50%"><img src="art/pump.webp" alt="A case study that follows one pump from record to repair"></td>
+<td width="50%"><img src="art/academy-home.webp" alt="EAM Academy home: continue from the next record, beside a steel centrifugal pump, PUMP-001"></td>
 </tr></table>
 
 **Learn asset management by fixing one pump.** 187 lessons and 110 SQL problems about machines, work orders and the people who forgot to close them. Every lesson is now in plain words, and every query explains itself line by line, running in your browser on SQLite compiled to WebAssembly. Members only, behind a PIN.
